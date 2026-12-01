@@ -52,7 +52,7 @@ const projects = [
     tags: ['TypeScript', 'EVM', 'Security'],
     href: 'https://github.com/silencebeat/onchain-security-monitor',
     visibility: 'PUBLIC REPO',
-    visual: 'identity'
+    visual: 'onchain'
   },
   {
     number: '07', name: 'Binance Orderflow Scalper', type: 'TRADING SYSTEM · FULL STACK', visibility: 'PRIVATE REPO',
@@ -211,6 +211,7 @@ function App() {
                 <div className={`project-visual visual-${project.visual}`}>
                   <span className="project-number">PROJECT {project.number}</span>
                   {project.visual === 'identity' && <div className="visual-identity"><div className="identity-flow"><div className="identity-step"><span>01</span><b>TRUSTED IDENTITY</b><small>Verified principal</small></div><div className="identity-arrow">→</div><div className="identity-step identity-policy"><span>02</span><b>POLICY ENGINE</b><small>Default deny · RBAC</small></div><div className="identity-arrow">→</div><div className="identity-step"><span>03</span><b>RESOURCE ACCESS</b><small>Tenant-aware checks</small></div></div><div className="identity-caption"><ShieldCheck size={15}/> AUTHORIZATION BEFORE EXECUTION</div></div>}
+                  {project.visual === 'onchain' && <div className="visual-onchain"><div className="chain-header"><span>LIVE MONITOR</span><i>● ACTIVE</i></div><div className="chain-events"><div><b>OWNERSHIP TRANSFERRED</b><small>Contract event · Ownership change</small><em>DETECTED</em></div><div><b>LARGE TOKEN TRANSFER</b><small>Wallet activity · Threshold rule</small><em>FLAGGED</em></div><div><b>UNLIMITED APPROVAL</b><small>Token allowance · Risk signal</small><em>ALERT</em></div></div><div className="chain-footer">EVM MULTI-CHAIN · RULE-BASED ALERTING</div></div>}
                   {project.visual === 'market' && <div className="market-visual"><div className="market-bars">{[28,48,38,70,52,86,60,96,72,112,83,128,94,108].map((h,i)=><i key={i} style={{height:h}} />)}</div><div className="market-line" /><span>ORDER FLOW / LIVE</span></div>}
                   {project.visual === 'rag' && <div className="rag-visual"><div className="rag-node node-a">SOURCE</div><div className="rag-node node-b">RETRIEVE</div><div className="rag-node node-c">CONTEXT</div><div className="rag-node node-d">ANSWER</div><div className="rag-connect" /></div>}
                   {project.visual === 'agents' && <div className="agent-visual"><div className="agent-center"><BrainCircuit size={34} /></div>{['RESEARCH','PLAN','BUILD','REVIEW'].map((v,i)=><span className={`agent-label agent-${i}`} key={v}>{v}</span>)}</div>}
