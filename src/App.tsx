@@ -175,7 +175,7 @@ function App() {
             <div className="project-grid">
               {projects.map((project) => <article className="project-card reveal" key={project.number}>
                 <div className={`project-visual visual-${project.visual}`}>
-                  <span className="project-number">{project.number} / 06</span>
+                  <span className="project-number">PROJECT {project.number}</span>
                   {project.visual === 'identity' && <div className="visual-identity"><div className="identity-shield"><ShieldCheck size={48} /></div><div className="identity-nodes"><i /><i /><i /><i /></div><span>IDENTITY LAYER</span></div>}
                   {project.visual === 'market' && <div className="market-visual"><div className="market-bars">{[28,48,38,70,52,86,60,96,72,112,83,128,94,108].map((h,i)=><i key={i} style={{height:h}} />)}</div><div className="market-line" /><span>ORDER FLOW / LIVE</span></div>}
                   {project.visual === 'rag' && <div className="rag-visual"><div className="rag-node node-a">SOURCE</div><div className="rag-node node-b">RETRIEVE</div><div className="rag-node node-c">CONTEXT</div><div className="rag-node node-d">ANSWER</div><div className="rag-connect" /></div>}
