@@ -8,45 +8,45 @@ import {
 
 const projects = [
   {
-    number: '01', name: 'MCP Identity Guard', type: 'OPEN-SOURCE SECURITY',
+    number: '01', name: 'MCP Identity Guard', type: 'OPEN-SOURCE SECURITY', visibility: 'PUBLIC REPO',
     description: 'A TypeScript security layer for MCP servers, focused on identity-aware access control and safer tool execution.',
     tags: ['TypeScript', 'MCP', 'Security'],
     href: 'https://github.com/silencebeat/mcp-identity-guard',
     visual: 'identity'
   },
   {
-    number: '02', name: 'Binance Orderflow Scalper', type: 'TRADING SYSTEM · FULL STACK',
+    number: '02', name: 'Binance Orderflow Scalper', type: 'TRADING SYSTEM · FULL STACK', visibility: 'PRIVATE REPO',
     description: 'An experimental order-flow trading system with a dedicated web interface for strategy configuration and monitoring.',
     tags: ['Node.js', 'TypeScript', 'WebSocket'],
-    href: 'https://github.com/silencebeat/binance-orderflow-scalper',
+    href: null,
     visual: 'market'
   },
   {
-    number: '03', name: 'Enterprise RAG Platform', type: 'AI INFRASTRUCTURE',
+    number: '03', name: 'Enterprise RAG Platform', type: 'AI INFRASTRUCTURE', visibility: 'PRIVATE REPO',
     description: 'A foundation for enterprise knowledge retrieval, tenant-aware data boundaries, and grounded AI workflows.',
     tags: ['Python', 'RAG', 'PostgreSQL'],
-    href: 'https://github.com/silencebeat/enterprise-rag-platform',
+    href: null,
     visual: 'rag'
   },
   {
-    number: '04', name: 'OpenCompany AI', type: 'AI-POWERED WORKFLOWS',
+    number: '04', name: 'OpenCompany AI', type: 'AI-POWERED WORKFLOWS', visibility: 'PRIVATE REPO',
     description: 'Exploring a local-first virtual company powered by specialized agents, orchestrated workflows, and human direction.',
     tags: ['Python', 'Agents', 'Ollama'],
-    href: 'https://github.com/silencebeat/opencompany-ai',
+    href: null,
     visual: 'agents'
   },
   {
-    number: '05', name: 'Ofreen', type: 'PRODUCT · FOUNDER & CTO',
+    number: '05', name: 'Ofreen', type: 'PRODUCT · FOUNDER & CTO', visibility: 'PRODUCT',
     description: 'Building an AI-powered peer-to-peer services marketplace, from product discovery and architecture to implementation.',
     tags: ['Product Engineering', 'AI-assisted', 'Backend'],
     href: 'https://ofreen.com',
     visual: 'ofreen'
   },
   {
-    number: '06', name: 'Matching Engine Research', type: 'PERFORMANCE ENGINEERING',
+    number: '06', name: 'Matching Engine Research', type: 'PERFORMANCE ENGINEERING', visibility: 'RESEARCH',
     description: 'Benchmarking matching-engine implementations across Rust, Go, Python, and Node.js. Rust reached ~8M orders/sec in a test benchmark—not production throughput.',
     tags: ['Rust', 'Node.js', 'Benchmarking'],
-    href: 'https://github.com/silencebeat',
+    href: null,
     visual: 'engine'
   },
 ];
@@ -183,7 +183,7 @@ function App() {
                   {project.visual === 'ofreen' && <div className="ofreen-visual"><span className="ofreen-symbol">o</span><span>IDEAS INTO ACTION</span><div className="ofreen-pill">MARKETPLACE / 01</div></div>}
                   {project.visual === 'engine' && <div className="engine-visual"><span>8,000,000</span><small>ORDERS / SEC*</small><div className="engine-track"><i /></div><small>*TEST BENCHMARK · RUST</small></div>}
                 </div>
-                <div className="project-info"><span className="project-type">{project.type}</span><h3>{project.name}</h3><p>{project.description}</p><div className="project-footer"><div className="tag-list">{project.tags.map(tag=><span key={tag}>{tag}</span>)}</div><a href={project.href} target="_blank" rel="noreferrer" aria-label={`Open ${project.name}`}><ArrowUpRight size={19} /></a></div></div>
+                <div className="project-info"><div className="project-meta"><span className="project-type">{project.type}</span><span className={`repo-badge ${project.visibility === 'PUBLIC REPO' ? 'repo-public' : project.visibility === 'PRIVATE REPO' ? 'repo-private' : 'repo-other'}`}>{project.visibility}</span></div><h3>{project.name}</h3><p>{project.description}</p><div className="project-footer"><div className="tag-list">{project.tags.map(tag=><span key={tag}>{tag}</span>)}</div>{project.href ? <a href={project.href} target="_blank" rel="noreferrer" aria-label={`Open ${project.name} ${project.visibility === 'PUBLIC REPO' ? 'repository' : 'website'}`}><ArrowUpRight size={19} /></a> : <span className="project-no-link" aria-label="No public link"><LockKeyhole size={15} /></span>}</div></div>
               </article>)}
             </div>
           </div>
