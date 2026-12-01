@@ -15,38 +15,78 @@ const projects = [
     visual: 'identity'
   },
   {
-    number: '02', name: 'Binance Orderflow Scalper', type: 'TRADING SYSTEM · FULL STACK', visibility: 'PRIVATE REPO',
+    number: '02', name: 'Architecture Reviewer', type: 'AI ENGINEERING TOOL',
+    description: 'A reusable AI skill for evidence-based software architecture reviews, covering system boundaries, dependencies, reliability, security, and actionable recommendations grounded in repository evidence.',
+    tags: ['AI Skills', 'Architecture', 'Code Review'],
+    href: 'https://github.com/silencebeat/architecture-reviewer',
+    visibility: 'PUBLIC REPO',
+    visual: 'rag'
+  },
+  {
+    number: '03', name: 'Crypto Matching Engine Comparison', type: 'PERFORMANCE ENGINEERING',
+    description: 'A multi-language limit and market order matching engine comparing Rust, Go, Python, and TypeScript, with FIFO price-time priority and a repeatable 3-million-order benchmark.',
+    tags: ['Rust', 'Go', 'Python', 'TypeScript'],
+    href: 'https://github.com/silencebeat/crypto_matching_engine_comparison',
+    visibility: 'PUBLIC REPO',
+    visual: 'engine'
+  },
+  {
+    number: '04', name: 'Market Maker Simulator', type: 'TRADING SYSTEM · SIMULATION',
+    description: 'A token/IDR market-making simulator with a live order book, WebSocket updates, depth visualization, simulated trades, and real-time unrealized PnL calculations.',
+    tags: ['JavaScript', 'WebSocket', 'Order Book'],
+    href: 'https://github.com/silencebeat/market_maker_simulation',
+    visibility: 'PUBLIC REPO',
+    visual: 'market'
+  },
+  {
+    number: '05', name: 'npm Upgrade Genie', type: 'DEVELOPER TOOLING · AI',
+    description: 'An AI-assisted npm dependency upgrade tool that detects outdated packages, classifies semantic-version updates, and can generate reviewable package.json patches.',
+    tags: ['TypeScript', 'Node.js', 'OpenAI'],
+    href: 'https://github.com/silencebeat/npm-upgrade-genie',
+    visibility: 'PUBLIC REPO',
+    visual: 'agents'
+  },
+  {
+    number: '06', name: 'On-chain Security Monitor', type: 'BLOCKCHAIN · SECURITY',
+    description: 'A modular EVM multi-chain monitor that detects ownership changes, large transfers, and unlimited token approvals, with console and optional Telegram alerts.',
+    tags: ['TypeScript', 'EVM', 'Security'],
+    href: 'https://github.com/silencebeat/onchain-security-monitor',
+    visibility: 'PUBLIC REPO',
+    visual: 'identity'
+  },
+  {
+    number: '07', name: 'Binance Orderflow Scalper', type: 'TRADING SYSTEM · FULL STACK', visibility: 'PRIVATE REPO',
     description: 'An experimental order-flow trading system with a dedicated web interface for strategy configuration and monitoring.',
     tags: ['Node.js', 'TypeScript', 'WebSocket'],
     href: null,
     visual: 'market'
   },
   {
-    number: '03', name: 'Enterprise RAG Platform', type: 'AI INFRASTRUCTURE', visibility: 'PRIVATE REPO',
+    number: '08', name: 'Enterprise RAG Platform', type: 'AI INFRASTRUCTURE', visibility: 'PRIVATE REPO',
     description: 'A foundation for enterprise knowledge retrieval, tenant-aware data boundaries, and grounded AI workflows.',
     tags: ['Python', 'RAG', 'PostgreSQL'],
     href: null,
     visual: 'rag'
   },
   {
-    number: '04', name: 'OpenCompany AI', type: 'AI-POWERED WORKFLOWS', visibility: 'PRIVATE REPO',
+    number: '09', name: 'OpenCompany AI', type: 'AI-POWERED WORKFLOWS', visibility: 'PRIVATE REPO',
     description: 'Exploring a local-first virtual company powered by specialized agents, orchestrated workflows, and human direction.',
     tags: ['Python', 'Agents', 'Ollama'],
     href: null,
     visual: 'agents'
   },
   {
-    number: '05', name: 'Ofreen', type: 'PRODUCT · FOUNDER & CTO', visibility: 'PRODUCT',
+    number: '10', name: 'Ofreen', type: 'PRODUCT · FOUNDER & CTO', visibility: 'PRODUCT',
     description: 'Building an AI-powered peer-to-peer services marketplace, from product discovery and architecture to implementation.',
     tags: ['Product Engineering', 'AI-assisted', 'Backend'],
     href: 'https://ofreen.com',
     visual: 'ofreen'
   },
   {
-    number: '06', name: 'Matching Engine Research', type: 'PERFORMANCE ENGINEERING', visibility: 'RESEARCH',
-    description: 'Benchmarking matching-engine implementations across Rust, Go, Python, and Node.js. Rust reached ~8M orders/sec in a test benchmark—not production throughput.',
-    tags: ['Rust', 'Node.js', 'Benchmarking'],
-    href: null,
+    number: '03', name: 'Crypto Matching Engine Comparison', type: 'PERFORMANCE ENGINEERING', visibility: 'PUBLIC REPO',
+    description: 'A multi-language limit and market order matching engine comparing Rust, Go, Python, and TypeScript, with FIFO price-time priority and a repeatable 3-million-order benchmark.',
+    tags: ['Rust', 'Go', 'Python', 'TypeScript'],
+    href: 'https://github.com/silencebeat/crypto_matching_engine_comparison',
     visual: 'engine'
   },
 ];
