@@ -82,13 +82,7 @@ const projects = [
     href: 'https://ofreen.com',
     visual: 'ofreen'
   },
-  {
-    number: '03', name: 'Crypto Matching Engine Comparison', type: 'PERFORMANCE ENGINEERING', visibility: 'PUBLIC REPO',
-    description: 'A multi-language limit and market order matching engine comparing Rust, Go, Python, and TypeScript, with FIFO price-time priority and a repeatable 3-million-order benchmark.',
-    tags: ['Rust', 'Go', 'Python', 'TypeScript'],
-    href: 'https://github.com/silencebeat/crypto_matching_engine_comparison',
-    visual: 'engine'
-  },
+
 ];
 
 const capabilities = [
