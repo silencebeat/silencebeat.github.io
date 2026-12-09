@@ -8,14 +8,28 @@ import {
 
 const projects = [
   {
-    number: '01', name: 'MCP Identity Guard', type: 'OPEN-SOURCE SECURITY', visibility: 'PUBLIC REPO',
+    number: '01', name: 'Ofreen', type: 'PRODUCT · FOUNDER & CTO', visibility: 'PRODUCT',
+    description: 'Building an AI-powered peer-to-peer services marketplace, from product discovery and architecture to implementation.',
+    tags: ['Product Engineering', 'AI-assisted', 'Backend'],
+    href: 'https://ofreen.com',
+    visual: 'ofreen'
+  },
+  {
+    number: '02', name: 'NestLens', type: 'NESTJS DEVELOPER TOOLING · OBSERVABILITY', visibility: 'PUBLIC REPO',
+    description: 'A centralized application intelligence and observability dashboard for NestJS. Connect multiple backend services in one place to explore module relationships, inspect and test API routes, and monitor health, performance, and logs.',
+    tags: ['NestJS', 'Node.js', 'TypeScript', 'Observability'],
+    href: 'https://github.com/silencebeat/nestjs-devtools-dashboard',
+    visual: 'architecture'
+  },
+  {
+    number: '03', name: 'MCP Identity Guard', type: 'OPEN-SOURCE SECURITY', visibility: 'PUBLIC REPO',
     description: 'A TypeScript security layer for MCP servers, focused on identity-aware access control and safer tool execution.',
     tags: ['TypeScript', 'MCP', 'Security'],
     href: 'https://github.com/silencebeat/mcp-identity-guard',
     visual: 'identity-panel'
   },
   {
-    number: '02', name: 'Architecture Reviewer', type: 'AI ENGINEERING TOOL',
+    number: '04', name: 'Architecture Reviewer', type: 'AI ENGINEERING TOOL',
     description: 'A reusable AI skill for evidence-based software architecture reviews, covering system boundaries, dependencies, reliability, security, and actionable recommendations grounded in repository evidence.',
     tags: ['AI Skills', 'Architecture', 'Code Review'],
     href: 'https://github.com/silencebeat/architecture-reviewer',
@@ -23,7 +37,7 @@ const projects = [
     visual: 'rag'
   },
   {
-    number: '03', name: 'Crypto Matching Engine Comparison', type: 'PERFORMANCE ENGINEERING',
+    number: '05', name: 'Crypto Matching Engine Comparison', type: 'PERFORMANCE ENGINEERING',
     description: 'A multi-language limit and market order matching engine comparing Rust, Go, Python, and TypeScript, with FIFO price-time priority and a repeatable 3-million-order benchmark.',
     tags: ['Rust', 'Go', 'Python', 'TypeScript'],
     href: 'https://github.com/silencebeat/crypto_matching_engine_comparison',
@@ -31,7 +45,7 @@ const projects = [
     visual: 'engine'
   },
   {
-    number: '04', name: 'Market Maker Simulator', type: 'TRADING SYSTEM · SIMULATION',
+    number: '06', name: 'Market Maker Simulator', type: 'TRADING SYSTEM · SIMULATION',
     description: 'A token/IDR market-making simulator with a live order book, WebSocket updates, depth visualization, simulated trades, and real-time unrealized PnL calculations.',
     tags: ['JavaScript', 'WebSocket', 'Order Book'],
     href: 'https://github.com/silencebeat/market_maker_simulation',
@@ -39,7 +53,7 @@ const projects = [
     visual: 'market'
   },
   {
-    number: '05', name: 'npm Upgrade Genie', type: 'DEVELOPER TOOLING · AI',
+    number: '07', name: 'npm Upgrade Genie', type: 'DEVELOPER TOOLING · AI',
     description: 'An AI-assisted npm dependency upgrade tool that detects outdated packages, classifies semantic-version updates, and can generate reviewable package.json patches.',
     tags: ['TypeScript', 'Node.js', 'OpenAI'],
     href: 'https://github.com/silencebeat/npm-upgrade-genie',
@@ -47,7 +61,7 @@ const projects = [
     visual: 'agents'
   },
   {
-    number: '06', name: 'On-chain Security Monitor', type: 'BLOCKCHAIN · SECURITY',
+    number: '08', name: 'On-chain Security Monitor', type: 'BLOCKCHAIN · SECURITY',
     description: 'A modular EVM multi-chain monitor that detects ownership changes, large transfers, and unlimited token approvals, with console and optional Telegram alerts.',
     tags: ['TypeScript', 'EVM', 'Security'],
     href: 'https://github.com/silencebeat/onchain-security-monitor',
@@ -55,41 +69,26 @@ const projects = [
     visual: 'onchain-panel'
   },
   {
-    number: '07', name: 'Binance Orderflow Scalper', type: 'TRADING SYSTEM · FULL STACK', visibility: 'PRIVATE REPO',
+    number: '09', name: 'Binance Orderflow Scalper', type: 'TRADING SYSTEM · FULL STACK', visibility: 'PRIVATE REPO',
     description: 'An experimental order-flow trading system with a dedicated web interface for strategy configuration and monitoring.',
     tags: ['Node.js', 'TypeScript', 'WebSocket'],
     href: null,
     visual: 'market'
   },
   {
-    number: '08', name: 'Enterprise RAG Platform', type: 'AI INFRASTRUCTURE', visibility: 'PRIVATE REPO',
+    number: '10', name: 'Enterprise RAG Platform', type: 'AI INFRASTRUCTURE', visibility: 'PRIVATE REPO',
     description: 'A foundation for enterprise knowledge retrieval, tenant-aware data boundaries, and grounded AI workflows.',
     tags: ['Python', 'RAG', 'PostgreSQL'],
     href: null,
     visual: 'rag'
   },
   {
-    number: '09', name: 'OpenCompany AI', type: 'AI-POWERED WORKFLOWS', visibility: 'PRIVATE REPO',
+    number: '11', name: 'OpenCompany AI', type: 'AI-POWERED WORKFLOWS', visibility: 'PRIVATE REPO',
     description: 'Exploring a local-first virtual company powered by specialized agents, orchestrated workflows, and human direction.',
     tags: ['Python', 'Agents', 'Ollama'],
     href: null,
     visual: 'agents'
-  },
-  {
-    number: '11', name: 'NestLens', type: 'NESTJS DEVELOPER TOOLING · OBSERVABILITY', visibility: 'PUBLIC REPO',
-    description: 'A centralized application intelligence and observability dashboard for NestJS. Connect multiple backend services in one place to explore module relationships, inspect and test API routes, and monitor health, performance, and logs.',
-    tags: ['NestJS', 'Node.js', 'TypeScript', 'Observability'],
-    href: 'https://github.com/silencebeat/nestjs-devtools-dashboard',
-    visual: 'architecture'
-  },
-  {
-    number: '10', name: 'Ofreen', type: 'PRODUCT · FOUNDER & CTO', visibility: 'PRODUCT',
-    description: 'Building an AI-powered peer-to-peer services marketplace, from product discovery and architecture to implementation.',
-    tags: ['Product Engineering', 'AI-assisted', 'Backend'],
-    href: 'https://ofreen.com',
-    visual: 'ofreen'
-  },
-
+  }
 ];
 
 const capabilities = [
