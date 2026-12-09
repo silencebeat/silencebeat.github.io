@@ -76,6 +76,13 @@ const projects = [
     visual: 'agents'
   },
   {
+    number: '11', name: 'NestLens', type: 'NESTJS DEVELOPER TOOLING · OBSERVABILITY', visibility: 'PUBLIC REPO',
+    description: 'A centralized application intelligence and observability dashboard for NestJS. Connect multiple backend services in one place to explore module relationships, inspect and test API routes, and monitor health, performance, and logs.',
+    tags: ['NestJS', 'Node.js', 'TypeScript', 'Observability'],
+    href: 'https://github.com/silencebeat/nestjs-devtools-dashboard',
+    visual: 'architecture'
+  },
+  {
     number: '10', name: 'Ofreen', type: 'PRODUCT · FOUNDER & CTO', visibility: 'PRODUCT',
     description: 'Building an AI-powered peer-to-peer services marketplace, from product discovery and architecture to implementation.',
     tags: ['Product Engineering', 'AI-assisted', 'Backend'],
